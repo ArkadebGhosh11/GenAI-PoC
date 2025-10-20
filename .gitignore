@@ -1,0 +1,31 @@
+# 🐍 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔐 Environment files
+.env
+
+# 🧱 Virtual environments
+.venv/
+venv/
+env/
+
+# 💾 Build / Artifact directories
+artifacts/
+frankzappa/
+
+# 🐳 Docker
+*.pid
+*.sock
+
+# 💻 IDE / Editor
+.vscode/
+.idea/
+
+# 🍎 macOS
+.DS_Store
+
+# 🚀 Logs
+*.log
